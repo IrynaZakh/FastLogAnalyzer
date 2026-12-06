@@ -1,0 +1,15 @@
+2026-11-29 10:00:01 [INFO] Server started on port 8080
+2026-11-29 10:00:03 [INFO] Database connection pool initialized
+2026-11-29 10:00:05 [WARNING] High memory usage detected: 82%
+2026-11-29 10:01:12 [ERROR] Failed to connect to database: timeout
+2026-11-29 10:01:15 [INFO] Retrying database connection...
+2026-11-29 10:01:16 [INFO] Connected to database successfully
+2026-11-29 10:02:40 [WARNING] Slow query detected: took 1450ms
+
+2026-11-29 10:03:05 [DEBUG] User session token refreshed
+2026-11-29 10:04:19 [ERROR] Null pointer exception in AuthModule
+2026-11-29 10:05:00 [INFO] User id=42 logged in
+Malformed line without timestamp or log level
+2026-11-29 10:06:11 [ERROR] Failed to connect to database: timeout
+2026-11-29 10:07:30 [WARNING] Disk space running low on /dev/sda1
+2026-11-29 10:08:00 [INFO] Scheduled backup completed
